@@ -161,38 +161,13 @@ LP-Diff consists of four key components:
 ```
 LP-Diff/
 │
-├── config/
-│   ├── LP-Diff.json                    # Main training config
-│   └── LP-Diff_optimized_10k.json      # Optimized config for large dataset
-│
-├── data/
-│   ├── LRHR.py                         # Dataset loader with baseline split
-│   ├── __init__.py                     # Dataset factory
-│   └── aug.py                          # Augmentation transforms
-│
-├── model/
-│   ├── model.py                        # LP-Diff diffusion model
-│   ├── __init__.py                     # Model factory
-│   └── networks.py                     # Network architectures
-│
-├── core/
-│   ├── logger.py                       # Logging utilities
-│   ├── metrics.py                      # PSNR, SSIM calculations
-│   └── wandb_logger.py                 # WandB integration
-│
-├── experiments/                        # Training outputs
-│   ├── LP-Diff_YYYYMMDD_HHMMSS/
-│   │   ├── checkpoint/                 # Model checkpoints
-│   │   ├── logs/                       # Training logs
-│   │   ├── results/                    # Validation images
-│   │   └── tb_logger/                  # TensorBoard logs
-│   └── ...
-│
-├── val_tracks.json                     # Validation split (auto-generated)
-├── test_tracks.json                    # Test split (auto-generated)
-├── run.py                              # Main training/validation script
-├── requirements.txt                    # Python dependencies
-└── README.md                           # This file
+├── config/              # Training and testing config files
+├── data/                # Data loading scripts
+├── experiments/         # Model checkpoints and logs
+├── figs/                # Visualization images for README and paper
+├── models/              # Model implementations
+├── requirements.txt     # Python dependencies
+└── run.py               # Main training/testing script
 ```
 
 ---
